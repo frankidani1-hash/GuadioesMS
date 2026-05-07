@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardiões da Semente - EE Floriana Lopes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="logos.css">
+    <style>
+        /* Animação suave para o carrossel de patrocinadores */
+        .marquee-container {
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            width: 100%;
+        }
+        .marquee-content {
+            display: inline-flex;
+            align-items: center;
+            animation: marquee 25s linear infinite;
+        }
+        /* Pausa a animação ao passar o mouse */
+        .marquee-container:hover .marquee-content {
+            animation-play-state: paused;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        
+        /* Ajuste para rolagem suave ao clicar nos links do menu */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+
+    <nav class="bg-green-700 text-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 font-bold text-xl tracking-wider flex items-center gap-2">
+                    🌱 Guardiões da Semente
+                </div>
+                
+                <div class="hidden md:flex space-x-6 items-center">
+                    <a href="#historia" class="hover:text-green-200 transition font-medium">A História</a>
+                    <a href="#horta" class="hover:text-green-200 transition font-medium">A Horta</a>
+                    
+                    <span class="text-green-200 text-sm border border-green-400/50 rounded-full px-3 py-1 cursor-help flex items-center gap-1" title="Módulo em Desenvolvimento">
+                        🎮 Gamificação <span class="text-[10px] bg-green-800 px-1 rounded">Breve</span>
+                    </span>
+                    <span class="text-green-200 text-sm border border-green-400/50 rounded-full px-3 py-1 cursor-help flex items-center gap-1" title="Módulo de Mapeamento GPS em Desenvolvimento">
+                        📍 Mapa das Plantas <span class="text-[10px] bg-green-800 px-1 rounded">Breve</span>
+                    </span>
+                    
+                    <a href="#login" class="bg-white text-green-700 px-5 py-2 rounded-lg font-semibold hover:bg-green-50 shadow-sm transition">Área Restrita</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-28 pb-16 bg-gradient-to-b from-green-50 to-stone-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-green-900 mb-6 leading-tight">
+                Cultivando o Nosso <span class="text-green-600">Amanhã</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-stone-600 max-w-4xl mx-auto mb-10 leading-relaxed">
+                Uma iniciativa que envolve alunos, professores e a comunidade local, transformando teoria em práticas regenerativas reais para o nosso futuro.
+            </p>
+            <a href="#horta" class="inline-block bg-green-600 text-white font-bold px-8 py-4 rounded-full shadow-lg hover:bg-green-700 hover:-translate-y-1 transition transform duration-200">
+                Conheça o Projeto
+            </a>
+        </div>
+    </section>
+
+    <section class="py-10 bg-white border-y border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 mb-4 text-center">
+            <h3 class="text-sm font-semibold text-stone-400 uppercase tracking-widest">Apoiadores Oficiais</h3>
+        </div>
+        <div class="marquee-container">
+            <div class="marquee-content gap-16 px-8">
+                <img src="assets/Sicredi.jpeg" alt="Logo Sicredi" class="logo object-contain transition">
+                <img src="assets/Prefeitura.jpeg" alt="Logo Prefeitura Municipal de Dourados" class="logo object-contain transition">
+                <img src="assets/Senar.jpeg" alt="Logo Senar MS" class="logo object-contain transition">
+                <img src="assets/Sanesul.jpeg" alt="Logo Sanesul" class="logo object-contain transition">
+                <img src="assets/Unigran.jpeg" alt="Logo Unigran" class="logo object-contain transition">
+
+                <img src="assets/Sicredi.jpeg" alt="Logo Sicredi" class="logo object-contain transition">
+                <img src="assets/Prefeitura.jpeg" alt="Logo Prefeitura Municipal de Dourados" class="logo object-contain transition">
+                <img src="assets/Senar.jpeg" alt="Logo Senar MS" class="logo object-contain transition">
+                <img src="assets/Sanesul.jpeg" alt="Logo Sanesul" class="logo object-contain transition">
+                <img src="assets/Unigran.jpeg" alt="Logo Unigran" class="logo object-contain transition">
+            </div>
+        </div>
+    </section>
+
+    <section id="historia" class="py-20 bg-stone-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-green-900 mb-4">A História das Sementes</h2>
+                <div class="w-24 h-1 bg-green-500 mx-auto rounded"></div>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100 text-lg text-stone-600 leading-relaxed">
+                <p class="mb-4">
+                    Desde o início da agricultura, as sementes têm sido o bem mais precioso da humanidade. Elas carregam a memória da terra, a resiliência das espécies e a promessa de sustento para as gerações futuras.
+                </p>
+                <p>
+                    O projeto Guardiões da Semente resgata esse valor ancestral, conectando a sabedoria da natureza com a educação moderna. Ao preservar e cultivar, não estamos apenas plantando alimentos, mas semeando consciência, responsabilidade e respeito pelo ciclo da vida.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="horta" class="py-20 bg-green-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Produção da Horta<br><span class="text-green-300">EE Floriana Lopes</span></h2>
+                    <p class="text-lg text-green-100 mb-6 leading-relaxed">
+                        Nossa horta é um laboratório vivo. Aqui, os muros da sala de aula se expandem para a terra. Os alunos colocam a mão na massa, acompanhando o processo desde a germinação da semente até a colheita.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <span class="bg-green-600 p-2 rounded-full">🌱</span>
+                            <span>Práticas de agricultura sustentável</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="bg-green-600 p-2 rounded-full">🤝</span>
+                            <span>Integração entre escola e comunidade</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="bg-green-600 p-2 rounded-full">🔬</span>
+                            <span>Aplicação prática das disciplinas escolares</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-green-700 aspect-video rounded-xl flex items-center justify-center border-4 border-green-600 shadow-2xl relative overflow-hidden">
+                    <div class="absolute inset-0 bg-black/20 z-10"></div>
+                    <span class="relative z-20 text-green-200 font-medium">[Inserir Foto da Horta da Escola Aqui]</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-900 text-stone-400 py-8 text-center">
+        <p>© 2026 Guardiões da Semente. Escola Estadual Floriana Lopes.</p>
+        <p class="text-sm mt-2">Dourados, MS - Brasil.</p>
+    </footer>
+
+</body>
+</html>

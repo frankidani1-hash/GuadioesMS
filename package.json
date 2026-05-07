@@ -1,0 +1,22 @@
+{
+  "name": "guardioes-da-semente",
+  "version": "1.0.0",
+  "description": "Website do projeto Guardiões da Semente - EE Floriana Lopes",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . --port 3000"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.1.0",
+    "@supabase/supabase-js": "^2.105.3"
+  },
+  "keywords": [
+    "educacao",
+    "sustentabilidade",
+    "horta",
+    "escola"
+  ],
+  "author": "bia_m",
+  "license": "MIT"
+}

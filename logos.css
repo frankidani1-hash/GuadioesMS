@@ -1,0 +1,11 @@
+.logo {
+  width: auto;
+  max-height: 64px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 250ms ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
